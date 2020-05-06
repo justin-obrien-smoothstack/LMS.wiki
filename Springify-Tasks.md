@@ -57,4 +57,5 @@ Librarian - SEAN
 JDBC - Trevor
 
 11 DAO - [Trevor first 4, Justin second 4, sean last 3]
+
 10 Entity - [sean first 4, trevor second 3, justin last 3]
